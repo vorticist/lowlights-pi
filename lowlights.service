@@ -1,0 +1,11 @@
+[Unit]
+Description=Lowlights Screensaver
+
+[Service]
+ExecStart=/usr/local/bin/lowlights
+Environment=DISPLAY=:0
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
